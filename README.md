@@ -46,4 +46,4 @@ Soy graduada del máster en Data Science e IA de Nuclio Digital School y vengo d
 
 ## 🤝 Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/miriam-santana-guerra-1ab67832) · [GitHub](https://github.com/MiriamSantG)
+[LinkedIn](www.linkedin.com/in/miriam-santana-guerra-1ab67832b) · [GitHub](https://github.com/MiriamSantG)
